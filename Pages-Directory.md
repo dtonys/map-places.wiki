@@ -2,6 +2,10 @@
 
 List all of the pages of the website and their purpose
 
+# User Roles
+  - `member`
+  - `admin`
+
 # Index
 
 
@@ -9,10 +13,10 @@ List all of the pages of the website and their purpose
 ## `/login`
 
 
-## Signup
+## `/signup`
 
 
-## View Places
+## `/view-places`
 
 
-## Plot Places
+## `/plot-places`
