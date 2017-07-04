@@ -5,7 +5,8 @@ List all of the pages of the website and their purpose
 # Index
 
 
-## Login
+# Pages
+## `/login`
 
 
 ## Signup
