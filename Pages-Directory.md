@@ -10,13 +10,13 @@ List all of the pages of the website and their purpose
 
 
 # Pages
-## `/login`
+### `/login`
 
 
-## `/signup`
+### `/signup`
 
 
-## `/view-places`
+### `/view-places`
 
 
-## `/plot-places`
+### `/plot-places`
