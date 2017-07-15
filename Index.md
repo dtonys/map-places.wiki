@@ -5,28 +5,29 @@ MapPlaces is a generic, map based webapp.  It is intended as a starting point an
 
 Admin users "plot" places on the map.  Member users can search and interact with these places.
 
-# Index
+## Index
 
 - [User roles](url)
 - [Pages](url)
 - [APIs](url)
 - [Data models](url)
 
-# User Roles
+## User Roles
   - `member`
   - `admin`
 
-# Index
+## Index
 
 
-# Pages
+## Pages
 ### `/login`
-
 
 ### `/signup`
 
-
 ### `/view-places`
 
-
 ### `/plot-places`
+
+## APIs
+
+## Data models
