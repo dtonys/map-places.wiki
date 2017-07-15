@@ -7,9 +7,10 @@ Admin users "plot" places on the map.  Member users can search and interact with
 
 # Index
 
-(linktext)[linktexturl]
-[linktext](linktexturl)
-
+- [User roles](url)
+- [Pages](url)
+- [APIs](url)
+- [Data models](url)
 
 # User Roles
   - `member`
