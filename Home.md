@@ -7,17 +7,14 @@ Admin users "plot" places on the map.  Member users can sign up, search, and int
 
 ## Index
 
-- [User roles](url)
-- [Pages](url)
-- [APIs](url)
-- [Data models](url)
+- [User roles](https://github.com/dtonys/map-places/wiki#user-roles)
+- [Pages](https://github.com/dtonys/map-places/wiki#pages)
+- [APIs](https://github.com/dtonys/map-places/wiki#apis)
+- [Data models](https://github.com/dtonys/map-places/wiki#data-models)
 
 ## User Roles
   - `member`
   - `admin`
-
-## Index
-
 
 ## Pages
 ### `/login`
