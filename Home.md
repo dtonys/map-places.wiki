@@ -5,6 +5,8 @@ MapPlaces is a generic, map based webapp.  It is intended as a starting point an
 
 Admin users "plot" places on the map.  Member users can sign up, search, and interact with these places.
 
+Trello: https://trello.com/b/leqVvglR/mapplaces
+
 ## Index
 
 - [User roles](https://github.com/dtonys/map-places/wiki#user-roles)
