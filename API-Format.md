@@ -32,6 +32,8 @@
 ```
 
 ### empty response ( success )
+```
 {
   data: null
 }
+```
