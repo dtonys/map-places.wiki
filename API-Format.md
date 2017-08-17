@@ -26,12 +26,14 @@
     {
       code: 'NOT_FOUND',
       message: 'User not found',
-    }
+    },
+    { ...error2 },
+    { ...error3 },
   ]
 }
 ```
 
-### empty response ( success )
+### empty success response
 ```
 {
   data: null
