@@ -14,6 +14,31 @@ Trello: https://trello.com/b/leqVvglR/mapplaces
 - [APIs](https://github.com/dtonys/map-places/wiki#apis)
 - [Data models](https://github.com/dtonys/map-places/wiki#data-models)
 
+## API JSON format
+// single object response
+```
+data: { obj1 }
+```
+
+// array response
+```
+data: {
+  ...
+  items: [ obj1, obj2 ]
+}
+```
+
+// error response
+```
+error: [
+  {
+    code: '',
+    message: '',
+  }
+]
+```
+
+
 ## User Roles
   - `member`
   - `admin`
